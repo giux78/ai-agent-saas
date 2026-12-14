@@ -6,6 +6,19 @@ import { cn } from "@/lib/utils"
 
 const works = [
   {
+    title: "Palingenesis",
+    category: "Official release · Training framework",
+    description:
+      "Post-train LLMs and agents from one config. Palingenesis provides supervised fine-tuning, token-exact agentic RL, on-policy and off-policy distillation, preference optimization, quantization-aware training, and model merging.",
+    highlights: ["Official release · v0.3.5", "Agentic RL", "Apache 2.0"],
+    links: [
+      { href: "https://mii-llm.github.io/palingenesis/", action: "Read the documentation" },
+      { href: "https://github.com/mii-llm/palingenesis", action: "Code on GitHub" },
+    ],
+    icon: Layers,
+    accent: "from-teal-500/15 via-cyan-500/5 to-transparent",
+  },
+  {
     title: "Nevso",
     category: "Local AI agent · Developer preview",
     description:
@@ -42,18 +55,6 @@ const works = [
     ],
     icon: Cpu,
     accent: "from-indigo-500/10 via-purple-500/5 to-transparent",
-  },
-  {
-    title: "Palingenesis",
-    category: "Training framework",
-    description:
-      "Research-informed fine-tuning with practical defaults. Memory-efficient training, native support for agentic data, and one configuration that scales from a single GPU to multi-node clusters.",
-    highlights: ["Memory-efficient", "Agentic training", "Multi-node ready"],
-    links: [
-      { href: "https://mii-llm.github.io/palingenesis/", action: "Read the documentation" },
-    ],
-    icon: Layers,
-    accent: "from-teal-500/10 via-cyan-500/5 to-transparent",
   },
 ]
 

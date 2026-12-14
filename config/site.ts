@@ -38,10 +38,10 @@ export const features = [
   {
     title: "Palingenesis",
     description:
-      "A memory-efficient fine-tuning framework with native support for agentic data, scaling from a single GPU to multi-node training.",
-    link: "https://mii-llm.github.io/palingenesis/",
-    icon: "docs",
-    category: "Training framework",
+      "Officially released v0.3.5 training framework for SFT, agentic RL, distillation, preference optimization, quantization-aware training, and model merging.",
+    link: "https://github.com/mii-llm/palingenesis",
+    icon: "github",
+    category: "Official release · Training framework",
     featured: true,
   },
   {
